@@ -38,7 +38,7 @@ const Hero = () => {
       <div className="card">
         {step <= messages.length ? (
           <>
-            <h1>Suraj, will you be My Valentine? 💌</h1>
+            <h1>Suraj, Will you be my soulmate? 💌</h1>
 
             <div className="msgWrap">
               {messages.slice(0, step).map((m, i) => (
